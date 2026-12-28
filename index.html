@@ -74,7 +74,7 @@
       <div class="portrait"><div class="hair"></div><div class="head"></div><div class="eyes"></div><div class="mouth"></div><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i></div>
       <div class="profile-info"><div class="name-row"><h2 id="name">Lena 26</h2><span id="status">THE ENIGMATIC ONE</span></div><div class="traits" id="traits"><span class="trait">Witty</span><span class="trait">Musician</span></div></div>
     </section>
-    <section class="dialogue"><div class="bubble"><p id="line">“You look like trouble… the expensive kind. I’m Lena. What do you call that outfit?”</p></div><div class="choices" id="choices"></div></section>
+    <section class="dialogue"><div class="bubble"><p id="line">“I was hoping someone here would make the night a little dangerous. I’m Lena—tell me what you’re thinking.”</p></div><div class="choices" id="choices"></div></section>
   </main>
   <footer><div class="hearts" id="hearts"></div><span class="age">18+ · FICTIONAL ADULTS ONLY</span></footer>
 </div>
@@ -82,9 +82,9 @@
 <div class="modal" id="modal"><div class="modal-card"><span style="color:#ef2d78;font:700 12px Arial">A PERFECT EVENING</span><h2 id="modalTitle">Connection found</h2><p id="modalText">Lena smiles. “Maybe the night isn’t over after all.”</p><button id="again">Play another night</button></div></div>
 <script>
 const scenes=[
- {name:'Lena',age:26,status:'THE ENIGMATIC ONE',line:'“You look like trouble… the expensive kind. I’m Lena. What do you call that outfit?”',traits:['Witty','Musician'],choices:[['Confident and expensive','+12 Charm','“It’s vintage confidence. Also, you look like you know every secret in this room.”',12],['Honest and charming','+8 Charm','“A questionable idea that had excellent tailoring.”',8],['Start with a joke','+5 Charm','“Bedazzled regret. You’re welcome.”',5]]},
- {name:'Nico',age:29,status:'THE NIGHT OWL',line:'“So, Lena tells me you know all the best after-hours spots. Care to prove it?”',traits:['Bold','Photographer'],choices:[['Take the lead','+10 Charm','“Only if you promise not to use the camera. I’m saving the mystery.”',10],['Ask about his work','+7 Charm','“Tell me what you see through that lens.”',7],['Play it cool','+4 Charm','“I know one. Mysterious enough for you?”',4]]},
- {name:'Maya',age:27,status:'THE BEAUTIFUL REBEL',line:'“Last call in twenty minutes. You could have a forgettable night—or come with us?”',traits:['Spontaneous','Traveler'],choices:[['Say yes','+12 Charm','“My planner is clear. Lead the way.”',12],['Suggest a dare','+9 Charm','“First, we settle who has the better stories.”',9],['Keep them guessing','+6 Charm','“Maybe. Convince me.”',6]]}
+ {name:'Lena',age:26,status:'THE ENIGMATIC ONE',line:'“I was hoping someone here would make the night a little dangerous. I’m Lena—tell me what you’re thinking.”',traits:['Witty','Musician'],choices:[['Confident and expensive','+12 Charm','“It’s vintage confidence. Also, you look like you know every secret in this room.”',12],['Honest and charming','+8 Charm','“A questionable idea that had excellent tailoring.”',8],['Start with a joke','+5 Charm','“Bedazzled regret. You’re welcome.”',5]]},
+ {name:'Nico',age:29,status:'THE NIGHT OWL',line:'“So, Lena thinks you’re trouble. I happen to like the way that looks on you—care to show me?”',traits:['Bold','Photographer'],choices:[['Take the lead','+10 Charm','“Only if you promise not to use the camera. I’m saving the mystery.”',10],['Ask about his work','+7 Charm','“Tell me what you see through that lens.”',7],['Play it cool','+4 Charm','“I know one. Mysterious enough for you?”',4]]},
+ {name:'Maya',age:27,status:'THE BEAUTIFUL REBEL',line:'“Last call is in twenty minutes. We could disappear quietly, or make tonight impossible to forget.”',traits:['Spontaneous','Traveler'],choices:[['Say yes','+12 Charm','“My planner is clear. Lead the way.”',12],['Suggest a dare','+9 Charm','“First, we settle who has the better stories.”',9],['Keep them guessing','+6 Charm','“Maybe. Convince me.”',6]]}
 ];
 let scene=0,charm=240,hearts=0;
 const heartsEl=document.getElementById('hearts');
